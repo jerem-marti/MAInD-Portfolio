@@ -42,12 +42,6 @@ useSchemaOrg([defineWebPage({ '@type': 'ContactPage' })])
         </a>
         <ul class="flex flex-col gap-3 max-w-[60ch]">
           <li class="text-[17px] md:text-[18px] leading-[1.55] text-brand-ink">
-            {{ t('common.availableLead') }}
-            <span class="[box-shadow:inset_0_-0.32em_0_var(--color-brand-accent)]">
-              {{ t('common.availableDate') }}
-            </span>.
-          </li>
-          <li class="text-[17px] md:text-[18px] leading-[1.55] text-brand-ink">
             {{ t('common.repliesFrEn') }}
           </li>
           <li class="text-[17px] md:text-[18px] leading-[1.55] text-brand-ink">
