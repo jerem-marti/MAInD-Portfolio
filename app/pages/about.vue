@@ -26,7 +26,6 @@ const facts = computed(() => [
   { key: t('about.facts.previouslyKey'), value: t('about.facts.previouslyValue') },
   { key: t('about.facts.languagesKey'), value: t('about.facts.languagesValue') },
   { key: t('about.facts.basedKey'), value: t('about.facts.basedValue') },
-  { key: t('about.facts.availableKey'), value: t('about.facts.availableValue') },
   { key: t('about.facts.festivalKey'), value: t('about.facts.festivalValue') },
 ])
 </script>

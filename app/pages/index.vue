@@ -525,16 +525,6 @@ function onRowActivate(r: IndexRow, e: MouseEvent) {
   <section class="mx-auto max-w-[1280px] px-5 md:px-10 lg:px-16 py-20 md:py-32">
     <UiSectionHead num="05" :label="t('home.contactLabel')" class="mb-12 md:mb-20" />
     <div class="grid grid-cols-12 gap-x-6 gap-y-12">
-      <div class="col-span-12 md:col-span-8">
-        <p
-          class="text-[32px] md:text-[56px] leading-[1.05] tracking-[-0.025em] font-medium text-brand-ink max-w-[16ch]"
-        >
-          {{ t('common.availableLead') }}
-          <span class="[box-shadow:inset_0_-0.32em_0_var(--color-brand-accent)]">
-            {{ t('common.availableDate') }}
-          </span>.
-        </p>
-      </div>
       <div
         class="col-span-12 md:col-span-8 md:col-start-1 grid grid-cols-1 md:grid-cols-3 gap-8"
       >
