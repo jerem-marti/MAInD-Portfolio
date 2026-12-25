@@ -148,6 +148,9 @@ export default defineNuxtConfig({
   },
 
   linkChecker: {
+    // The module only reports by default; make broken internal links (including
+    // missing files such as the CV PDFs) stop the build.
+    failOnError: true,
     excludeLinks: [
       // Instagram serves a login/bot wall to crawlers (non-200), so the checker
       // can't validate it. Verified manually instead.
